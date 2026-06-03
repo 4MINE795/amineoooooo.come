@@ -1,0 +1,45 @@
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#0f1923;
+color:white;
+}
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 40px;
+background:#111;
+}
+ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+.hero{
+text-align:center;
+padding:120px 20px;
+}
+.hero h1{
+font-size:60px;
+color:#ff4655;
+}
+button{
+padding:15px 25px;
+background:#ff4655;
+color:white;
+border:none;
+cursor:pointer;
+}
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:40px;
+}
+.card{
+background:#1a2733;
+padding:40px;
+border-radius:10px;
+width:180px;
+text-align:center;
+}
